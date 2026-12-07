@@ -1,0 +1,128 @@
+/* Marca del taller. Solo envuelve /taller, así que Forja Gym (la raíz) no cambia de color. */
+
+.marca {
+  --fondo: #f4efe6;
+  --texto: #1b1914;
+  --texto-suave: #5e584e;
+  --tarjeta: #fffdf8;
+  --borde: #e3d7c4;
+  --acento: #b87a14;
+  --acento-texto: #1c1406;
+  --chat-fondo: #efe4d2;
+  --chat-cabecera: #1a2744;
+  --burbuja-bot: #fffdf8;
+  --burbuja-cliente: #d9f0c9;
+  --boton-wa: #1a2744;
+  --sombra: 0 14px 34px rgba(26, 39, 68, 0.14);
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 280px at 0% -10%, rgba(184, 122, 20, 0.18), transparent 55%),
+    var(--fondo);
+  color: var(--texto);
+  color-scheme: light;
+}
+
+.marca :global(.avatar) {
+  background: #f0d7a2;
+  color: #1a2744;
+}
+
+/* El hueco del chat puede encogerse; los botones de ejemplo y la caja de escribir se quedan abajo. */
+.marca :global(.chat-cuerpo) {
+  min-height: 0;
+}
+
+.marca :global(.sugerencias),
+.marca :global(.chat-entrada) {
+  flex-shrink: 0;
+}
+
+.marca :global(.burbuja) a {
+  color: inherit;
+  font-weight: 600;
+  text-underline-offset: 2px;
+}
+
+.cintillo {
+  margin: 0 0 8px;
+  color: #8a5a10;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.prosa {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 16px 64px;
+}
+
+.prosa h1 {
+  margin-bottom: 8px;
+}
+
+.nota {
+  margin: 16px 0 28px;
+  padding: 12px 14px;
+  border-left: 4px solid #b87a14;
+  border-radius: 8px;
+  background: var(--tarjeta);
+}
+
+.prosa section {
+  margin-top: 22px;
+}
+
+.prosa h2 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+}
+
+.prosa p {
+  margin: 0 0 10px;
+  color: var(--texto-suave);
+}
+
+.volver {
+  display: block;
+  margin-bottom: 18px;
+  color: #1a2744;
+  font-weight: 600;
+}
+
+@media (prefers-color-scheme: dark) {
+  .marca {
+    --fondo: #12151b;
+    --texto: #f3eee6;
+    --texto-suave: #b7b0a4;
+    --tarjeta: #1c212b;
+    --borde: #343b4a;
+    --acento: #e6b15a;
+    --acento-texto: #1c1406;
+    --chat-fondo: #0e141d;
+    --chat-cabecera: #121a2b;
+    --burbuja-bot: #1c2433;
+    --burbuja-cliente: #1d4a38;
+    --boton-wa: #e6b15a;
+    --sombra: 0 14px 34px rgba(0, 0, 0, 0.45);
+    background:
+      radial-gradient(900px 280px at 0% -10%, rgba(230, 177, 90, 0.12), transparent 55%),
+      var(--fondo);
+    color-scheme: dark;
+  }
+
+  .cintillo,
+  .volver {
+    color: #e6b15a;
+  }
+
+  .nota {
+    border-left-color: #e6b15a;
+  }
+
+  .marca :global(.avatar) {
+    background: #e6b15a;
+    color: #1c1406;
+  }
+}
